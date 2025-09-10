@@ -28,3 +28,13 @@ pipeline {
                     //terminal shows container logs and is “blocked” by the container process.
             }
         }
+    }
+    post {
+        success {
+            echo 'Pipeline completed successfully!'
+        }
+        failure {
+            echo 'Pipeline failed. Please check the logs.'
+        }
+    }
+}
